@@ -1,0 +1,6 @@
+{
+  "name": "Imperativo - Spanish Imperative",
+  "description": "Իսպաներենի հրամայական եղանակի (Imperativo) ինտերակտիվ ուսուցման ծրագիր հայերեն բացատրություններով և 6 խաղ-մարզիչներով:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
